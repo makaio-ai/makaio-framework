@@ -4308,7 +4308,7 @@ __metadata:
     "@makaio/bus-transport-websocket": "workspace:*"
     "@makaio/kernel": "workspace:*"
     "@makaio/runtime-node": "workspace:*"
-    hono: "npm:^4.13.16"
+    hono: "npm:^4.13.26"
   peerDependencies:
     vite: ^8.0.12
   languageName: unknown
@@ -4392,7 +4392,7 @@ __metadata:
     "@types/react": "npm:^19.2.15"
     commander: "npm:^14.0.3"
     esbuild: "npm:^0.28.0"
-    hono: "npm:^4.13.16"
+    hono: "npm:^4.13.26"
     ink: "npm:^6.5.1"
     ink-testing-library: "npm:^3.0.0"
     react: "npm:^19.0.0"
@@ -4545,7 +4545,7 @@ __metadata:
     dotenv: "npm:^17.2.3"
     electrobun: "npm:^1.16.0"
     get-port: "npm:^7.0.0"
-    hono: "npm:^4.13.16"
+    hono: "npm:^4.13.26"
     lucide-react: "npm:^0.562.0"
     node-pty: "npm:^1.2.0-beta.8"
     react: "npm:^19.2.6"
@@ -4590,7 +4590,7 @@ __metadata:
     electron-builder: "npm:^26.15.7"
     esbuild: "npm:^0.28.0"
     get-port: "npm:^7.0.0"
-    hono: "npm:^4.13.16"
+    hono: "npm:^4.13.26"
     lucide-react: "npm:^0.562.0"
     react: "npm:^19.2.6"
     react-dom: "npm:^19.2.6"
@@ -4822,7 +4822,7 @@ __metadata:
     "@makaio/service-base": "workspace:*"
     "@makaio/test-utils": "workspace:*"
     "@types/node": "npm:^24.3.0"
-    hono: "npm:^4.13.16"
+    hono: "npm:^4.13.26"
     tsdown: "npm:0.22.0"
     typescript: "npm:^6.0.3"
     vitest: "npm:4.1.10"
@@ -5141,7 +5141,7 @@ __metadata:
     find-up: "npm:^7.0.0"
     glob: "npm:13.0.6"
     globby: "npm:^14.1.0"
-    hono: "npm:^4.13.16"
+    hono: "npm:^4.13.26"
     human-id: "npm:^4.1.3"
     jsdom: "npm:^26.1.0"
     knip: "npm:^6.14.2"
@@ -5188,7 +5188,7 @@ __metadata:
     drizzle-orm: "npm:^0.45.4"
     execa: "npm:^9.5.2"
     glob: "npm:13.0.6"
-    hono: "npm:^4.13.16"
+    hono: "npm:^4.13.26"
     node-pty: "npm:^1.2.0-beta.8"
     piscina: "npm:^5.1.4"
     tsx: "npm:^4.22.3"
@@ -5514,7 +5514,7 @@ __metadata:
   dependencies:
     "@makaio/bus-core": "workspace:*"
     "@makaio/contracts": "workspace:*"
-    hono: "npm:^4.13.16"
+    hono: "npm:^4.13.26"
   languageName: unknown
   linkType: soft
 
@@ -5555,7 +5555,7 @@ __metadata:
     "@makaio/runtime-node": "workspace:*"
     "@makaio/utils": "workspace:*"
     "@types/bun": "npm:^1.3.14"
-    hono: "npm:^4.13.16"
+    hono: "npm:^4.13.26"
     ws: "npm:^8.21.1"
   languageName: unknown
   linkType: soft
@@ -5599,7 +5599,7 @@ __metadata:
     drizzle-orm: "npm:0.45.4"
     execa: "npm:^9.5.2"
     glob: "npm:13.0.6"
-    hono: "npm:^4.13.16"
+    hono: "npm:^4.13.26"
     minimatch: "npm:^10.0.3"
     node-pty: "npm:^1.2.0-beta.8"
     piscina: "npm:^5.1.4"
@@ -16747,10 +16747,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hono@npm:4.13.16":
-  version: 4.13.16
-  resolution: "hono@npm:4.13.16"
-  checksum: 10c0/8a06f1d49bb98fd38a2bc4d5c1f5410b4c5a9fbe2dff85fbad2191a1b55fde93b64b63b2deba97d3e241630aedd800c57d1f4dc539e5f93ece81809fa63cbed9
+"hono@npm:4.13.26":
+  version: 4.13.26
+  resolution: "hono@npm:4.13.26"
+  checksum: 10c0/e9487f67d6d6f38561399ada36e804f6d35855f59adbf8aebe0621834da9769768959fbcbc2b948427e07647d3f0cc5d1eb62be173c7b6ff687bc295721f007d
   languageName: node
   linkType: hard
 
